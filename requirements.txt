@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit.learn
+matplotlib
+tensorboard
+streamlit
+scikeres
+tensorflow==2.21.0
